@@ -56,7 +56,7 @@ Each entry is tagged with its main tool or language, for example `Lean 4`, `Coq`
 
 ### Regulation
 
-- [carveout](https://github.com/esploro-group/carveout) - Fail-closed checks of actions against hash-pinned regulatory provisions (MiCA, UK FSMA/FCA, US SEC), with each decision exported to Lean 4 and checked by the kernel (maintained by the list authors). `Lean 4`
+- [carveout](https://github.com/esploro-group/carveout) - Fail-closed checks of actions against hash-pinned regulatory provisions (MiCA, UK FSMA/FCA, US SEC), with decisions optionally exported to Lean 4 and checked by the kernel (maintained by the list authors). `Lean 4`
 - [lexcore](https://github.com/esploro-group/lexcore) - Financial regulation formalised in Lean 4, with each provision pinned to its verbatim source text and SHA-256 hash and kernel-checked proofs about it (maintained by the list authors). `Lean 4`
 
 ### Foundations used by the projects above
@@ -75,7 +75,7 @@ These are general-purpose; they are listed because the finance work above builds
 - [Certified Symbolic Management of Financial Multi-party Contracts](http://jberthold.github.io/pdf/ICFP15Contracts-authorversion.pdf) - Bahr, Berthold and Elsman's ICFP 2015 paper giving a cash-flow semantics for contracts in Coq and extracting certified contract analyses to Haskell (author version). `Coq` `paper`
 - [Certifying Findel Derivatives for Blockchain](https://arxiv.org/abs/2005.13602) - Coq infrastructure to execute derivatives written in Findel and to prove properties about them ([code](https://github.com/andreiarusoaie/findel-semantics-coq), [Findel language](https://github.com/cryptolu/findel)). `Coq` `paper`
 - [HIPERFIT contracts](https://github.com/HIPERFIT/contracts) - Coq implementation and proofs accompanying the ICFP 2015 certified contracts paper, with earlier Haskell and Standard ML prototypes. `Coq`
-- [Marlowe](https://github.com/input-output-hk/marlowe) - Specification of the Marlowe financial contract language, with its semantics and proofs in [Isabelle/HOL](https://github.com/input-output-hk/marlowe/tree/master/isabelle). `Isabelle`
+- [Marlowe](https://github.com/marlowe-lang/marlowe) - Specification of the Marlowe financial contract language, with its semantics and proofs in [Isabelle/HOL](https://github.com/marlowe-lang/marlowe/tree/master/isabelle). `Isabelle`
 - [Marlowe: implementing and analysing financial contracts on blockchain](https://fc20.ifca.ai/wtsc/WTSC2020/WTSC20_paper_18.pdf) - WTSC 2020 paper describing Marlowe on Cardano and its Isabelle proofs, including conservation of money. `Isabelle` `paper`
 
 ## Trading systems and market mechanisms
@@ -119,7 +119,7 @@ A short selection; [Related lists](#related-lists) has fuller DeFi coverage.
 - [dafny-sc-fmics](https://github.com/Consensys/dafny-sc-fmics) - Token and simplified auction contracts specified and verified in Dafny ([paper](https://arxiv.org/abs/2208.02920)). `Dafny`
 - [rocq-of-solidity](https://github.com/formal-land/rocq-of-solidity) - Tool that translates Solidity smart contracts to Rocq so their behaviour can be proved. `Coq`
 - [SMTChecker](https://docs.soliditylang.org/en/latest/smtchecker.html) - Model checker built into the Solidity compiler that checks assertions and overflow conditions. `Solidity`
-- [Solana formal verification: a case study](https://osec.io/blog/2023-01-26-formally-verifying-solana-programs/) - Write-up of using the Kani model checker to verify invariants of a Solana multisig wallet program. `Kani` `Rust`
+- [Solana formal verification: a case study](https://osec.io/blog/formally-verifying-solana-programs/) - Write-up of using the Kani model checker to verify invariants of a Solana multisig wallet program. `Kani` `Rust`
 - [verified-smart-contracts](https://github.com/runtimeverification/verified-smart-contracts) - Smart contracts verified with the K framework, including ERC20 tokens, Uniswap and the Ethereum deposit contract. `K`
 
 ## Venues
