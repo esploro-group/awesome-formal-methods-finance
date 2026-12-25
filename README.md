@@ -97,6 +97,7 @@ These are general-purpose; they are listed because the finance work above builds
 
 - [EMVerify](https://github.com/EMVrace/EMVerify) - Tamarin model of the EMV card payment protocol, used to find two attacks and verify fixes in "The EMV Standard: Break, Fix, Verify" ([paper](https://arxiv.org/abs/2006.08249)). `Tamarin`
 - [Experiences with QuickCheck: Testing the Hard Stuff and Staying Sane](https://www.cs.tufts.edu/~nr/cs257/archive/john-hughes/quviq-testing.pdf) - Hughes's account of stateful property-based testing, including the race conditions it found in the database storage used by Klarna's invoicing system. `QuickCheck` `paper`
+- [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 NIST FIPS 203 ML-KEM-768 and FIPS 204 ML-DSA-65 HTTP 402 agent payment verifier and benchmark harness paired with a TLA+ audit surface for mandate and settlement invariants. `TLA+`
 - [payment-channel-tla](https://github.com/kit-dsn/payment-channel-tla) - TLA+ specification of Lightning Network payment channels, model-checked for their security property ([paper](https://arxiv.org/abs/2307.02342)). `TLA+`
 - [Voucher transaction system](https://github.com/tlaplus/Examples/tree/master/specifications/byihive) - TLA+ specifications of issuing, transferring, redeeming and cancelling vouchers as described in RFC 3506, with a TLAPS proof for the voucher life cycle. `TLA+`
 
